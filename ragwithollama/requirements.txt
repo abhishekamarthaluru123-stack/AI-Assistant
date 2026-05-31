@@ -1,0 +1,13 @@
+streamlit>=1.45.0
+langchain>=0.3.25
+langchain-community>=0.3.25
+langchain-core>=0.3.60
+langchain-text-splitters>=0.3.8
+langchain-huggingface>=0.2.0
+langchain-ollama>=0.3.3
+langchain-chroma>=0.2.4
+chromadb>=1.0.12
+sentence-transformers>=4.1.0
+pypdf>=5.5.0
+numpy>=2.2.0
+tqdm>=4.67.0
